@@ -38,6 +38,8 @@ Claude Desktop (MCP クライアント)
 - [Ollama](https://ollama.com/) が起動済みで `nomic-embed-text` がインストール済み
 - `hybrid-rag-pdf-jp` の `chroma_db/` が構築済み（`python rag.py` を一度実行済み）
 - Anthropic API キーを取得済み
+- **Node.js** v18以上（MCP Inspector使用時のみ必要）
+  https://nodejs.org/en/download から Prebuilt Installer をインストール
 
 ```bash
 ollama pull nomic-embed-text
